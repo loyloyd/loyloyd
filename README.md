@@ -16,16 +16,16 @@
 ---
 
 ### **About me**  
-- 🎮 **Elder Scrolls** enjoyer  
+- 🎮 **Elder Scrolls!!** 
 - 🛠 PC builder
 - 🛹 skateboarding
 - 🐧 I love Linux! 
-- 🎧 can't live without music
+- 🎧 life is cruel without sound
 
 ![tux](https://tenor.com/view/sparklepandalana-penguin-penguin-typing-gif-6893334903474882028.gif)
 ---
 
-### 📫 **Need help with code or PC builds? Reach me:**  
+### 📫 **Need help with code or building a PC? Reach me:**  
 [![Email](https://img.shields.io/badge/Gmail-grey?style=for-the-badge&logo=gmail)](mailto:loyloy79@gmail.com)
 [![Discord](https://img.shields.io/badge/loyds.-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/loyds.)  
 
