@@ -5,7 +5,7 @@
 
 - 💻 **Progamming student | Tech lover**  
 - 📍 Sao Paulo, Brazil
-- 📚 Currently studying **Java development**
+- 📚 Currently studying **Java development** & **CyberSec**
 - 🎯 Focus: **Back-end** | **Data Base** | **Security**  
 
 ---
@@ -16,10 +16,10 @@
 ---
 
 ### **About me**  
-- 🎮 **Elder Scrolls!!** 
-- 🛠 PC builder
+- 🛠 PC builder 
+- 🐧 I love Linux!
 - 🛹 skateboarding
-- 🐧 I love Linux! 
+- 🎮 **Elder Scrolls!!**
 - 🎧 life is cruel without sound
 
 ![tux](https://tenor.com/view/sparklepandalana-penguin-penguin-typing-gif-6893334903474882028.gif)
